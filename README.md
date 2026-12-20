@@ -56,7 +56,6 @@ uv python list
 uv python install 3.12
 uv venv env --python 3.12 --seed
 ```
-
 ### 3. Activate the environment and install dependencies
 
 In **Command Prompt**, run:
